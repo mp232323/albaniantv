@@ -1,6 +1,4 @@
 #EXTM3U
-# Albanian TV playlist
-#EXTM3U
 #EXTINF:-1,Unknown Channel 235
 http://goldtv.al
 #EXTINF:-1,DE: Sky Select HD 1
@@ -222,3 +220,4 @@ http://goldtv.al
 #EXTINF:-1,Living Tring
 http://goldtv.al
 #EXTINF:-1,Tring History
+ 
