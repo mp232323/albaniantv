@@ -1,223 +1,65 @@
 #EXTM3U
-#EXTINF:-1,Unknown Channel 235
-http://goldtv.al
-#EXTINF:-1,DE: Sky Select HD 1
-http://goldtv.al
-#EXTINF:-1,DE: Sky Select HD 2
-http://goldtv.al
-#EXTINF:-1,DE: Sky Select HD 3
-http://goldtv.al
-#EXTINF:-1,DE: Sky Select HD 4
-http://goldtv.al
-#EXTINF:-1,DE: Sky Select HD 5
-http://goldtv.al
+#EXTINF:-1,A2 CNN
+https://tv.a2news.com/live/smil:a2cnnweb.stream.smil/playlist.m3u8
+#EXTINF:-1,AlbKanale Music TV
+https://albportal.net/albkanalemusic.m3u8
+#EXTINF:-1,Alpo TV
+https://vs.sednastream.com:1936/alportv/alportv/playlist.m3u8
+#EXTINF:-1,CNA
+https://live1.mediadesk.al/cnatvlive.m3u8
+#EXTINF:-1,Fieri TV
+https://live.fieritv.com/hls/fieritv/index.m3u8
+#EXTINF:-1,News 24
+https://tv.balkanweb.com/news24/livestream/playlist.m3u8
+#EXTINF:-1,NTV
+https://protokolldns.xyz/ntv.l.i.v.e5547892023/index.m3u8
+#EXTINF:-1,Ora News
+https://live1.mediadesk.al/oranews.m3u8
+#EXTINF:-1,Panorama TV
+https://159.69.221.56/panorama/livestream/playlist.m3u8
+#EXTINF:-1,Report TV
+https://deb10stream.duckdns.org/hls/stream.m3u8
+#EXTINF:-1,RTSH 1
+http://178.33.11.6:8696/live/rtsh1ott/playlist.m3u8
+#EXTINF:-1,RTSH 2
+http://178.33.11.6:8696/live/rtsh2/playlist.m3u8
+#EXTINF:-1,RTSH 24
+http://178.33.11.6:8696/live/rtsh24/playlist.m3u8
+#EXTINF:-1,RTSH Shqip
+http://178.33.11.6:8696/live/rtshshqip/playlist.m3u8
+#EXTINF:-1,RTSH Sport
+http://178.33.11.6:8696/live/rtshsport/playlist.m3u8
+#EXTINF:-1,Syri TV
+https://stream.syritv.al/live/syritv/playlist.m3u8
+#EXTINF:-1,Tropoja Televizion
+https://live.prostream.al/al/smil:tropojatv.smil/playlist.m3u8
+#EXTINF:-1,TV 7 Albania
+https://vs.sednastream.com:1936/tv7/tv7/playlist.m3u8
+#EXTINF:-1,TV Johaniter
+https://protokolldns.xyz/johaniterweb44547dsd/index.m3u8
+#EXTINF:-1,Vizion Plus
+https://tringliveviz.akamaized.net/delta/105/out/u/qwaszxerdfcvrtryuy.m3u8
+#EXTINF:-1,Zjarr TV
+https://zjarr.future.al/hls/playlist.m3u8
+#EXTINF:-1,Kohavision
+https://gjirafa-video-live.gjirafa.net/gjvideo-livestream/lj9-pxm-o53-rp0/tracks-v4a1/mono.m3u8
+#EXTINF:-1,RTK 3
+https://gjirafa-video-live.gjirafa.net/gjvideo-livestream/rtk3/index.m3u8
+#EXTINF:-1,RTV21
+https://gjirafa-video-live.gjirafa.net/gjvideo-live/2cz-npl-jfn-9he/tracks-v2a1/mono.m3u8
+#EXTINF:-1,T7
+https://gjirafa-video-live.gjirafa.net/gjvideo-livestream-specific/1z8-byc-4ee-lc9/index.m3u8
+#EXTINF:-1,TV Arbëria 3 Fëmijë
+https://ssh101.bozztv.com/ssh101/rtvarberia3/playlist.m3u8
+#EXTINF:-1,TV Arbëria 4 Muzikë
+https://ssh101.bozztv.com/ssh101/rtvarberia4/playlist.m3u8
+#EXTINF:-1,TV Arbëria Retro Hits
+https://ssh101.bozztv.com/ssh101/rtvarberiaretro/playlist.m3u8
+#EXTINF:-1,TV Arta
+https://gjirafa-video-live.gjirafa.net/gjvideo-live/mps-vgx-u9p-qv1/index.m3u8
+#EXTINF:-1,TV Dielli
+http://stream.tvdielli.com:8081/dielli/index.m3u8
 #EXTINF:-1,TV Opoja
-http://goldtv.al
-#EXTINF:-1,Star TV
-http://goldtv.al
-#EXTINF:-1,Show IV TR
-http://goldtv.al
-#EXTINF:-1,Televizioni R | Prishtin
-http://goldtv.al
-#EXTINF:-1,Prva
-http://goldtv.al
-#EXTINF:-1,MRT 2
-http://goldtv.al
-#EXTINF:-1,Mekke Live
-http://goldtv.al
-#EXTINF:-1,MEDINA LIVE
-http://goldtv.al
-#EXTINF:-1,Kral Pop TR
-http://goldtv.al
-#EXTINF:-1,A Spor
-http://goldtv.al
-#EXTINF:-1,Kanal D TR
-http://goldtv.al
-#EXTINF:-1,Kanal 7 TV
-http://goldtv.al
-#EXTINF:-1,HRT 2
-http://goldtv.al
-#EXTINF:-1,HRT 1
-http://goldtv.al
-#EXTINF:-1,HD Media 3D
-http://goldtv.al
-#EXTINF:-1,B92
-http://goldtv.al
-#EXTINF:-1,ATV TR
-http://goldtv.al
-#EXTINF:-1,Tribuna TV
-http://goldtv.al
-#EXTINF:-1,Syri Vizion
-http://goldtv.al
-#EXTINF:-1,SRF info
-http://goldtv.al
-#EXTINF:-1,SRE 2
-http://goldtv.al
-#EXTINF:-1,SRF 1
-http://goldtv.al
-#EXTINF:-1,RIL Nitro
-http://goldtv.al
-#EXTINF:-1,NEWS TV | Prishtine
-http://goldtv.al
-#EXTINF:-1,Unknown Channel 205
-http://goldtv.al
-#EXTINF:-1,RTL Living HR
-http://goldtv.al
-#EXTINF:-1,RTL 8 HD
-http://goldtv.al
-#EXTINF:-1,RTL 7 HD
-http://goldtv.al
-#EXTINF:-1,RTL 5 HD
-http://goldtv.al
-#EXTINF:-1,RTL 4 HD
-http://goldtv.al
-#EXTINF:-1,Pink World
-http://goldtv.al
-#EXTINF:-1,Pink Thriller
-http://goldtv.al
-#EXTINF:-1,Pink Romance
-http://goldtv.al
-#EXTINF:-1,Pink Reality
-http://goldtv.al
-#EXTINF:-1,Pink Premium
-http://goldtv.al
-#EXTINF:-1,Pink Horror
-http://goldtv.al
-#EXTINF:-1,Pink Crime & Mystery
-http://goldtv.al
-#EXTINF:-1,Pink Comedy
-http://goldtv.al
-#EXTINF:-1,NPO Zappelin Xtra/Humor TV
-http://goldtv.al
-#EXTINF:-1,NPO Politiek/Best
-http://goldtv.al
-#EXTINF:-1,NPO Doc
-http://goldtv.al
-#EXTINF:-1,NPO 3 HD
-http://goldtv.al
-#EXTINF:-1,NPO 2 HD
-http://goldtv.al
-#EXTINF:-1,NPO 1 HD
-http://goldtv.al
-#EXTINF:-1,Net 5
-http://goldtv.al
-#EXTINF:-1,MTV
-http://goldtv.al
-#EXTINF:-1,Ketnet
-http://goldtv.al
-#EXTINF:-1,Jim
-http://goldtv.al
-#EXTINF:-1,HBO HD
-http://goldtv.al
-#EXTINF:-1,HBO 3
-http://goldtv.al
-#EXTINF:-1,HBO 2
-http://goldtv.al
-#EXTINF:-1,Film 1 Comedy
-http://goldtv.al
-#EXTINF:-1,Film 1 Action
-http://goldtv.al
-#EXTINF:-1,Acht
-http://goldtv.al
-#EXTINF:-1,24 Kitchen HR
-http://goldtv.al
-#EXTINF:-1,ER Bein Sport 1 HD
-http://goldtv.al
-#EXTINF:-1,FR Bein Sport 2 HD
-http://goldtv.al
-#EXTINF:-1,AR: beINSport 1 HD
-http://goldtv.al
-#EXTINF:-1,AR: beINSport 2 HD
-http://goldtv.al
-#EXTINF:-1,AR: beINSport 3 HD
-http://goldtv.al
-#EXTINF:-1,AR: beINSport 4 HD
-http://goldtv.al
-#EXTINF:-1,AR: beINSport 5 HD
-http://goldtv.al
-#EXTINF:-1,AR: beINSport 6 HD
-http://goldtv.al
-#EXTINF:-1,AR: beINSport 7 HD
-http://goldtv.al
-#EXTINF:-1,AR: beINSport 8 HD
-http://goldtv.al
-#EXTINF:-1,AR: beINSport 9 HD
-http://goldtv.al
-#EXTINF:-1,AR: beINSport 10 HD
-http://goldtv.al
-#EXTINF:-1,Vox Deutschland
-http://goldtv.al
-#EXTINF:-1,Kabel 1 Deutschland
-http://goldtv.al
-#EXTINF:-1,ProSieben Deutschland
-http://goldtv.al
-#EXTINF:-1,Sat1 Deutschland
-http://goldtv.al
-#EXTINF:-1,RTL Deutschland
-http://goldtv.al
-#EXTINF:-1,RTL 2 Deutschland
-http://goldtv.al
-#EXTINF:-1,Super RTL Deutschland
-http://goldtv.al
-#EXTINF:-1,Sky Action Deutschland
-http://goldtv.al
-#EXTINF:-1,Sky Emotion Deutschland
-http://goldtv.al
-#EXTINF:-1,Sky Cinema 1 Deutschland
-http://goldtv.al
-#EXTINF:-1,Sky Cinema 24 Deutschland
-http://goldtv.al
-#EXTINF:-1,Sky Comedy Deutschland
-http://goldtv.al
-#EXTINF:-1,Sky Cinema Deutschland
-http://goldtv.al
-#EXTINF:-1,UK Sky Living HD
-http://goldtv.al
-#EXTINF:-1,Vitaya
-http://goldtv.al
-#EXTINF:-1,ILC
-http://goldtv.al
-#EXTINF:-1,Sport 1 Select HD
-http://goldtv.al
-#EXTINF:-1,Sky Sport Austria
-http://goldtv.al
-#EXTINF:-1,Fox Sport 1 HD
-http://goldtv.al
-#EXTINF:-1,Fox Sport 2
-http://goldtv.al
-#EXTINF:-1,Eurosport HD
-http://goldtv.al
-#EXTINF:-1,Sky Sport News HD
-http://goldtv.al
-#EXTINF:-1,Sky Bundesliga
-http://goldtv.al
-#EXTINF:-1,Sky Sport 1 HD Deutschland
-http://goldtv.al
-#EXTINF:-1,Sky Sport 2 HD Deutschland
-http://goldtv.al
-#EXTINF:-1,UK SPORTS F1
-http://goldtv.al
-#EXTINF:-1,UK SKY SPORTS 1
-http://goldtv.al
-#EXTINF:-1,UK SKY SPORTS 2
-http://goldtv.al
-#EXTINF:-1,UK SKY SPORTS 3
-http://goldtv.al
-#EXTINF:-1,UK SKY SPORTS 4
-http://goldtv.al
-#EXTINF:-1,UK SKY SPORTS 5
-http://goldtv.al
-#EXTINF:-1,UK BT Sports 1 HD
-http://goldtv.al
-#EXTINF:-1,UK BT Sports 2 HD
-http://goldtv.al
-#EXTINF:-1,Lig TV 1
-http://goldtv.al
-#EXTINF:-1,Unknown Channel 26
-http://goldtv.al
-#EXTINF:-1,Junior TV
-http://goldtv.al
-#EXTINF:-1,Living Tring
-http://goldtv.al
-#EXTINF:-1,Tring History
- 
+http://ip.opoja.tv:1935/tvopoja/tvopoja/playlist.m3u8
+#EXTINF:-1,TV Syri
+https://gjirafa-video-live.gjirafa.net/gjvideo-live/xej-xnb-ba0-kup/index.m3u8
